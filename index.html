@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backyard Café — Premium Coffee & Kitchen</title>
+<meta name="description" content="Backyard Café — a modern, warm coffeehouse for slow mornings and good conversation. Coffee, snacks, desserts and combos made fresh daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-mark"><span>B</span><span>a</span><span>c</span><span>k</span><span>y</span><span>a</span><span>r</span><span>d</span></div>
+  <div class="loader-bar"><i></i></div>
+</div>
+
+<div class="bean-field"></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="mark"><i class="fa-solid fa-mug-hot"></i></span>Backyard</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+      <a href="contact.html" class="btn btn-primary btn-sm">Reserve a Table</a>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="about.html">About</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary">Reserve a Table</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg"><div class="grain"></div></div>
+  <div class="hero-orb o1"></div>
+  <div class="hero-orb o2"></div>
+  <div class="container">
+    <div class="hero-copy">
+      <span class="eyebrow">Backyard Café · Est. 2018</span>
+      <h1>Slow mornings, <span class="script">good</span> coffee, better company.</h1>
+      <p class="lede">A warm corner for people who treat coffee like a ritual — small-batch roasts, honest food, and a room that feels like your favourite backyard.</p>
+      <div class="hero-ctas">
+        <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Reserve a Table</a>
+        <a href="menu.html" class="btn btn-outline"><i class="fa-solid fa-mug-saucer"></i> View Menu</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>40k+</b><span>Cups Served</span></div>
+        <div class="stat"><b>4.9★</b><span>Customer Rating</span></div>
+        <div class="stat"><b>6 Yrs</b><span>Roasting Craft</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=900&auto=format&fit=crop" alt="Barista pouring latte art">
+      </div>
+      <div class="hero-float f1"><span class="ico"><i class="fa-solid fa-leaf"></i></span><div><b>Single-Origin</b><span>Ethically sourced</span></div></div>
+      <div class="hero-float f2"><span class="ico"><i class="fa-solid fa-star"></i></span><div><b>4.9 / 5</b><span>2,300+ reviews</span></div></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><div class="line"><i></i></div>Scroll</div>
+</section>
+
+<!-- ============ FEATURED MENU ============ -->
+<section>
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div><span class="eyebrow">From the kitchen</span><h2>Crowd favourites,<br>made fresh daily.</h2></div>
+      <p>A small taste of what's brewing — our most-loved coffee, snacks and desserts, picked by regulars.</p>
+    </div>
+    <div class="menu-scroller" data-reveal>
+      <div class="dish-card"><span class="tag-pill">Bestseller</span>
+        <div class="dish-img"><img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=600&auto=format&fit=crop" alt="Iced caramel latte"></div>
+        <div class="dish-body"><div class="row"><h4>Caramel Cloud Latte</h4><span class="price">$5.50</span></div><p>Espresso, steamed milk, salted caramel foam.</p></div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=600&auto=format&fit=crop" alt="Avocado toast"></div>
+        <div class="dish-body"><div class="row"><h4>Smashed Avocado Toast</h4><span class="price">$8.00</span></div><p>Sourdough, chilli flakes, soft egg, lime.</p></div>
+      </div>
+      <div class="dish-card"><span class="tag-pill">New</span>
+        <div class="dish-img"><img src="https://images.unsplash.com/photo-1542181961-9590d0c79dab?q=80&w=600&auto=format&fit=crop" alt="Matcha latte"></div>
+        <div class="dish-body"><div class="row"><h4>Ceremonial Matcha</h4><span class="price">$6.00</span></div><p>Stone-ground matcha, oat milk, honey.</p></div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=600&auto=format&fit=crop" alt="Chocolate dessert"></div>
+        <div class="dish-body"><div class="row"><h4>Molten Choc Tart</h4><span class="price">$7.50</span></div><p>Dark chocolate, sea salt, vanilla cream.</p></div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-img"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600&auto=format&fit=crop" alt="Cold brew"></div>
+        <div class="dish-body"><div class="row"><h4>12-Hour Cold Brew</h4><span class="price">$4.75</span></div><p>Slow-steeped, smooth, served over ice.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT PREVIEW ============ -->
+<section class="about-section">
+  <div class="container about-preview">
+    <div class="imgwrap" data-reveal>
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=900&auto=format&fit=crop" alt="Café interior">
+      <div class="glass stat-card"><b>6+</b><span>Years of craft</span></div>
+    </div>
+    <div data-reveal>
+      <span class="eyebrow">Our story</span>
+      <h2>Built for the people<br>who linger.</h2>
+      <p>Backyard Café started as a single espresso cart and grew into a neighbourhood ritual — a place engineered for slow mornings, deep conversations, and coffee worth waiting for.</p>
+      <div class="about-feature"><span class="ico"><i class="fa-solid fa-seedling"></i></span><div><h5>Ethically Sourced Beans</h5><p>Direct-trade relationships with three family farms.</p></div></div>
+      <div class="about-feature"><span class="ico"><i class="fa-solid fa-fire"></i></span><div><h5>Roasted In-House</h5><p>Small batches, roasted weekly for peak freshness.</p></div></div>
+      <a href="about.html" class="btn btn-outline">Our Full Story <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section>
+  <div class="container">
+    <div class="section-head" data-reveal style="justify-content:center; text-align:center; flex-direction:column;">
+      <span class="eyebrow" style="justify-content:center;">Loved locally</span>
+      <h2>What our regulars say</h2>
+    </div>
+    <div class="swiper testi-swiper" data-reveal>
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="glass testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"The best flat white in the city, hands down. The space feels like a hug — I've practically moved my office here."</p>
+            <div class="testi-author"><img src="https://i.pravatar.cc/80?img=32" alt="Maya R."><div><b>Maya R.</b><span>Regular since 2021</span></div></div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="glass testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Their cold brew ruined every other café for me. Plus the staff remembers my order — small things matter."</p>
+            <div class="testi-author"><img src="https://i.pravatar.cc/80?img=15" alt="Dev K."><div><b>Dev K.</b><span>Freelance designer</span></div></div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="glass testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Booked a table for a first date here — ended up coming back every weekend since. Great food, better vibe."</p>
+            <div class="testi-author"><img src="https://i.pravatar.cc/80?img=47" alt="Aria S."><div><b>Aria S.</b><span>Local student</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination" style="position:relative; margin-top:24px;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY / INSTAGRAM ============ -->
+<section>
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div><span class="eyebrow">@backyardcafe</span><h2>Moments from the room</h2></div>
+      <a href="gallery.html" class="btn btn-outline">View Full Gallery</a>
+    </div>
+    <div class="insta-grid" data-reveal>
+      <a href="gallery.html"><img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=600&auto=format&fit=crop" alt="Café moment"></a>
+      <a href="gallery.html"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=400&auto=format&fit=crop" alt="Café moment"></a>
+      <a href="gallery.html"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=400&auto=format&fit=crop" alt="Café moment"></a>
+      <a href="gallery.html"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=600&auto=format&fit=crop" alt="Café moment"></a>
+      <a href="gallery.html"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=400&auto=format&fit=crop" alt="Café moment"></a>
+      <a href="gallery.html"><img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?q=80&w=400&auto=format&fit=crop" alt="Café moment"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT CTA ============ -->
+<section>
+  <div class="container">
+    <div class="cta-banner" data-reveal>
+      <span class="eyebrow" style="justify-content:center;">Visit us</span>
+      <h2>Your table in the backyard<br>is waiting.</h2>
+      <p>Reserve ahead for weekends — our corner seats go fast.</p>
+      <a href="contact.html" class="btn btn-primary">Reserve a Table <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="mark"><i class="fa-solid fa-mug-hot"></i></span>Backyard</a>
+        <p>A neighbourhood café for slow mornings, honest food, and coffee worth the wait.</p>
+        <div class="social-row">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div><h5>Explore</h5><ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Reservations</a></li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>14 Maple Grove St, Brooklyn</li>
+        <li>hello@backyardcafe.com</li>
+        <li>+1 (555) 014‑2200</li>
+      </ul></div>
+      <div>
+        <h5>Newsletter</h5>
+        <p style="color:var(--text-dim); font-size:13px; margin-bottom:0;">Get fresh menu drops & events in your inbox.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="you@email.com" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Backyard Café. All rights reserved.</span>
+      <span>Designed with ♥ for coffee people.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/15550142200" class="whatsapp-fab" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

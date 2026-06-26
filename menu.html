@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Backyard Café</title>
+<meta name="description" content="Explore Backyard Café's menu — coffee, beverages, snacks, desserts and special combos, made fresh daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-mark"><span>M</span><span>e</span><span>n</span><span>u</span></div>
+  <div class="loader-bar"><i></i></div>
+</div>
+
+<div class="bean-field"></div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="mark"><i class="fa-solid fa-mug-hot"></i></span>Backyard</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+      <a href="contact.html" class="btn btn-primary btn-sm">Reserve a Table</a>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav">
+  <a href="index.html">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="about.html">About</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary">Reserve a Table</a>
+</div>
+
+<section class="page-hero">
+  <div class="hero-bg"><div class="grain"></div></div>
+  <div class="container">
+    <span class="eyebrow">Made fresh, daily</span>
+    <h1>The Menu</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> / Menu</div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="menu-filters" data-reveal>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="coffee">Coffee</button>
+      <button class="filter-btn" data-filter="beverages">Beverages</button>
+      <button class="filter-btn" data-filter="snacks">Snacks</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+      <button class="filter-btn" data-filter="combos">Special Combos</button>
+    </div>
+
+    <div class="menu-grid">
+
+      <div class="menu-item" data-cat="coffee" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=300&auto=format&fit=crop" alt="Flat white"></div>
+        <div class="info"><div class="row"><h4>Classic Flat White</h4><span class="price">$4.50</span></div><p>Double espresso, velvety steamed milk.</p><div class="badges"><span>Hot</span><span>Bestseller</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="coffee" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=300&auto=format&fit=crop" alt="Caramel latte"></div>
+        <div class="info"><div class="row"><h4>Caramel Cloud Latte</h4><span class="price">$5.50</span></div><p>Salted caramel foam, oat milk option.</p><div class="badges"><span>Hot</span><span>Iced</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="coffee" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=300&auto=format&fit=crop" alt="Cold brew"></div>
+        <div class="info"><div class="row"><h4>12-Hour Cold Brew</h4><span class="price">$4.75</span></div><p>Slow-steeped, smooth, zero bitterness.</p><div class="badges"><span>Iced</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="coffee" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1442550528053-c431ecb55509?q=80&w=300&auto=format&fit=crop" alt="Espresso"></div>
+        <div class="info"><div class="row"><h4>Single-Origin Espresso</h4><span class="price">$3.50</span></div><p>Rotating micro-lot, tasting notes on card.</p><div class="badges"><span>Hot</span></div></div>
+      </div>
+
+      <div class="menu-item" data-cat="beverages" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1542181961-9590d0c79dab?q=80&w=300&auto=format&fit=crop" alt="Matcha latte"></div>
+        <div class="info"><div class="row"><h4>Ceremonial Matcha</h4><span class="price">$6.00</span></div><p>Stone-ground matcha, oat milk, honey.</p><div class="badges"><span>Hot</span><span>Iced</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="beverages" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1546171753-1f6c0c64f2c2?q=80&w=300&auto=format&fit=crop" alt="Fresh juice"></div>
+        <div class="info"><div class="row"><h4>Citrus Sunrise Juice</h4><span class="price">$5.00</span></div><p>Orange, carrot, ginger — pressed daily.</p><div class="badges"><span>Cold</span><span>Vegan</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="beverages" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=300&auto=format&fit=crop" alt="Hot chocolate"></div>
+        <div class="info"><div class="row"><h4>Dark Cocoa Steamer</h4><span class="price">$5.25</span></div><p>70% cocoa, whipped cream, cinnamon dust.</p><div class="badges"><span>Hot</span></div></div>
+      </div>
+
+      <div class="menu-item" data-cat="snacks" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=300&auto=format&fit=crop" alt="Avocado toast"></div>
+        <div class="info"><div class="row"><h4>Smashed Avocado Toast</h4><span class="price">$8.00</span></div><p>Sourdough, chilli flakes, soft egg, lime.</p><div class="badges"><span>Vegetarian</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="snacks" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1539252554453-80ab65ce3586?q=80&w=300&auto=format&fit=crop" alt="Croissant"></div>
+        <div class="info"><div class="row"><h4>Butter Croissant</h4><span class="price">$3.75</span></div><p>Laminated 24 hours, baked every morning.</p><div class="badges"><span>Bakery</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="snacks" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1528736235302-52922df5c122?q=80&w=300&auto=format&fit=crop" alt="Sandwich"></div>
+        <div class="info"><div class="row"><h4>Grilled Halloumi Sandwich</h4><span class="price">$9.50</span></div><p>Roast pepper, rocket, herb aioli.</p><div class="badges"><span>Vegetarian</span></div></div>
+      </div>
+
+      <div class="menu-item" data-cat="desserts" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=300&auto=format&fit=crop" alt="Chocolate tart"></div>
+        <div class="info"><div class="row"><h4>Molten Choc Tart</h4><span class="price">$7.50</span></div><p>Dark chocolate, sea salt, vanilla cream.</p><div class="badges"><span>Bestseller</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="desserts" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=300&auto=format&fit=crop" alt="Cheesecake"></div>
+        <div class="info"><div class="row"><h4>Basque Burnt Cheesecake</h4><span class="price">$6.75</span></div><p>Caramelised top, creamy centre.</p><div class="badges"><span>Bakery</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="desserts" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?q=80&w=300&auto=format&fit=crop" alt="Carrot cake"></div>
+        <div class="info"><div class="row"><h4>Spiced Carrot Cake</h4><span class="price">$6.25</span></div><p>Walnut crumble, cream cheese frosting.</p><div class="badges"><span>Bakery</span></div></div>
+      </div>
+
+      <div class="menu-item" data-cat="combos" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=300&auto=format&fit=crop" alt="Breakfast combo"></div>
+        <div class="info"><div class="row"><h4>Backyard Breakfast Combo</h4><span class="price">$13.00</span></div><p>Flat white + avocado toast + fruit cup.</p><div class="badges"><span>Save 15%</span></div></div>
+      </div>
+      <div class="menu-item" data-cat="combos" data-reveal>
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1463797221720-6b07e6426c24?q=80&w=300&auto=format&fit=crop" alt="Sweet combo"></div>
+        <div class="info"><div class="row"><h4>Sweet Tooth Combo</h4><span class="price">$11.50</span></div><p>Cold brew + choc tart slice.</p><div class="badges"><span>Save 10%</span></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div><span class="eyebrow">Chef's picks</span><h2>Recommended this week</h2></div>
+    </div>
+    <div class="chef-strip" data-reveal>
+      <div class="chef-pick"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=400&auto=format&fit=crop" alt="Flat white"><div class="overlay"><span class="crown"><i class="fa-solid fa-crown"></i> Chef's pick</span><h5>Classic Flat White</h5></div></div>
+      <div class="chef-pick"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=400&auto=format&fit=crop" alt="Choc tart"><div class="overlay"><span class="crown"><i class="fa-solid fa-crown"></i> Chef's pick</span><h5>Molten Choc Tart</h5></div></div>
+      <div class="chef-pick"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=400&auto=format&fit=crop" alt="Avocado toast"><div class="overlay"><span class="crown"><i class="fa-solid fa-crown"></i> Chef's pick</span><h5>Smashed Avocado Toast</h5></div></div>
+      <div class="chef-pick"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=400&auto=format&fit=crop" alt="Breakfast combo"><div class="overlay"><span class="crown"><i class="fa-solid fa-crown"></i> Chef's pick</span><h5>Backyard Breakfast Combo</h5></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta-banner" data-reveal>
+      <span class="eyebrow" style="justify-content:center;">Hungry already?</span>
+      <h2>Reserve your table<br>before the rush.</h2>
+      <a href="contact.html" class="btn btn-primary">Reserve Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="mark"><i class="fa-solid fa-mug-hot"></i></span>Backyard</a>
+        <p>A neighbourhood café for slow mornings, honest food, and coffee worth the wait.</p>
+        <div class="social-row">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div><h5>Explore</h5><ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Reservations</a></li>
+      </ul></div>
+      <div><h5>Contact</h5><ul>
+        <li>14 Maple Grove St, Brooklyn</li>
+        <li>hello@backyardcafe.com</li>
+        <li>+1 (555) 014‑2200</li>
+      </ul></div>
+      <div>
+        <h5>Newsletter</h5>
+        <p style="color:var(--text-dim); font-size:13px; margin-bottom:0;">Get fresh menu drops & events in your inbox.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="you@email.com" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Backyard Café. All rights reserved.</span>
+      <span>Designed with ♥ for coffee people.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/15550142200" class="whatsapp-fab" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
